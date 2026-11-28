@@ -1,0 +1,150 @@
+{
+  "source_repo": "coleifer/huey",
+  "source_url": "https://github.com/coleifer/huey",
+  "audit_date": "2026-11-28T08:58:06.441301",
+  "scanner_version": "1.3.0",
+  "findings_count": 17,
+  "severity_breakdown": {
+    "CRITICAL": 12,
+    "MEDIUM": 4,
+    "HIGH": 1
+  },
+  "findings": [
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/tests/test_postgres.py",
+      "line": 52
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/tests/test_postgres.py",
+      "line": 124
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/tests/test_postgres.py",
+      "line": 135
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 910
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 912
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 923
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 985
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 1211
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 1220
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "huey/storage.py",
+      "line": 1327
+    },
+    {
+      "id": "PY-CRYPTO-001",
+      "name": "Weak hash for security use",
+      "severity": "MEDIUM",
+      "cwe": "CWE-328",
+      "file": "huey/storage.py",
+      "line": 1532
+    },
+    {
+      "id": "PY-CRYPTO-001",
+      "name": "Weak hash for security use",
+      "severity": "MEDIUM",
+      "cwe": "CWE-328",
+      "file": "huey/storage.py",
+      "line": 1608
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "huey/serializer.py",
+      "line": 31
+    },
+    {
+      "id": "PY-CRYPTO-001",
+      "name": "Weak hash for security use",
+      "severity": "MEDIUM",
+      "cwe": "CWE-328",
+      "file": "huey/serializer.py",
+      "line": 67
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "huey/tests/test_api.py",
+      "line": 1173
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "huey/tests/test_api.py",
+      "line": 2909
+    },
+    {
+      "id": "PY-CRYPTO-001",
+      "name": "Weak hash for security use",
+      "severity": "MEDIUM",
+      "cwe": "CWE-328",
+      "file": "huey/tests/test_storage.py",
+      "line": 697
+    }
+  ]
+}
